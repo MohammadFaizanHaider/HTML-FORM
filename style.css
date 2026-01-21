@@ -45,7 +45,9 @@ h1{
 }
 @media(max-width: 300px){
     body{
-        min-height: 200vh;
+        background-image: url(https://images.pexels.com/photos/631342/pexels-photo-631342.jpeg);
+        background-repeat: no-repeat;
+        background-size: cover;
     }
     #f1{
         width: 245px;
