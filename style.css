@@ -45,7 +45,7 @@ h1{
 }
 @media(max-width: 300px){
     body{
-      height: 100vh;
+        min-height: 100vh;
     }
     #f1{
         width: 245px;
