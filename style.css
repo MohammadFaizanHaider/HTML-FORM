@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lobster&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NO:wght@100..400&family=Playwrite+US+Trad+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://images.pexels.com/photos/631342/pexels-photo-631342.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#f1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    gap: 20px;
+    border-style: outset;
+    width: 309px;
+    height: 346px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+input{
+    padding-block: 5px;
+    padding-inline: 5px;
+    border-radius: 2px;
+    border-style: outset;
+    background-color: whitesmoke;
+}
+button{
+    padding-block: 5px;
+    padding-inline: 8px;
+    border-radius: 33px;
+    border-style: inset;
+    background-color: whitesmoke;
+}
+h1{
+    font-family: "Lobster", sans-serif;
+}
+@media(max-width: 300px){
+    body{
+      height: 100vh;
+    }
+    #f1{
+        width: 245px;
+        height: 308px;
+        margin-bottom: 86px;
+    }
+    input{
+        padding-block: 3px;
+        padding-inline: 4px;
+    }
+    h1{
+        font-size: 29px;
+    }
+    button{
+        padding-block: 4px;
+        padding-inline: 7px;
+    }
+}
