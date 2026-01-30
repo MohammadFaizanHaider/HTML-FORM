@@ -23,8 +23,6 @@ body{
     border-style: outset;
     width: 309px;
     height: 346px;
-    background-repeat: no-repeat;
-    background-size: cover;
 }
 input{
     padding-block: 5px;
@@ -43,7 +41,7 @@ button{
 h1{
     font-family: "Lobster", sans-serif;
 }
-@media(max-width: 300px){
+@media(max-width: 320px){
     body{
         height: 100vh;
     }
