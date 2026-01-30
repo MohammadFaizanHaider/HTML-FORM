@@ -41,13 +41,14 @@ button{
 h1{
     font-family: "Lobster", sans-serif;
 }
-@media(max-width: 320px){
+@media(max-width: 400px){
     body{
         height: 100vh;
     }
     #f1{
         width: 245px;
         height: 308px;
+        margin-top: 0px;
     }
     input{
         padding-block: 3px;
